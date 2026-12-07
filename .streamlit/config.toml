@@ -1,0 +1,14 @@
+[server]
+fileWatcherType = "none"
+runOnSave = false
+headless = false
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+primaryColor = "#1E3A8A"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F8FAFC"
+textColor = "#0F172A"
+font = "sans serif"
