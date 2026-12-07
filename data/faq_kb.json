@@ -1,0 +1,302 @@
+[
+  {
+    "faq_id": "FAQ-001",
+    "intent": "activate_my_card",
+    "risk_tier": "low",
+    "question_en": "How do I activate my new bank card?",
+    "question_am": "አዲሱን የባንክ ካርዴን እንዴት አነቃዋለሁ?",
+    "answer_en": "To activate your new card, open the mobile banking app, go to Cards -> Activate New Card, enter the last 4 digits of your card, and confirm with an SMS OTP. Alternatively, insert the card at any bank ATM and perform a balance inquiry with your temporary PIN.",
+    "answer_am": "አዲሱን ካርድዎን ለማንቃት የሞባይል ባንኪንግ አፑን ይክፈቱና 'ካርዶች -> አዲስ ካርድ አንቃ' ውስጥ ገብተው የካርድዎን የመጨረሻ 4 ቁጥሮች ያስገቡ እና በኤስኤምኤስ የሚላክልዎትን ኮድ ያረጋግጡ። በአማራጭ በማንኛውም የባንካችን ኤቲኤም ጊዜያዊ ፒን በመጠቀም ቀሪ ሂሳብ በማየት ማንቃት ይችላሉ።",
+    "policy_note": "Never ask the customer to share their full card number, CVV, or PIN in chat."
+  },
+  {
+    "faq_id": "FAQ-002",
+    "intent": "change_pin",
+    "risk_tier": "low",
+    "question_en": "How can I change my card PIN?",
+    "question_am": "የካርዴን ፒን እንዴት መቀየር እችላለሁ?",
+    "answer_en": "You can change your card PIN at any of our bank ATMs by selecting 'PIN Services -> Change PIN' after entering your current PIN. For security, avoid birthdates or repeated digits and never share your PIN with anyone, including bank staff.",
+    "answer_am": "የካርድዎን ፒን በማንኛውም የባንካችን ኤቲኤም ላይ 'የፒን አገልግሎት -> ፒን ቀይር' የሚለውን በመምረጥ መቀየር ይችላሉ። ለደህንነት ሲባል የልደት ቀን ወይም ተደጋጋሚ ቁጥሮችን አይጠቀሙ፤ ፒንዎንም ለማንም (ለባንክ ሰራተኞች ጭምር) አያጋሩ።",
+    "policy_note": "Self-service via ATM or authenticated app PIN menu only."
+  },
+  {
+    "faq_id": "FAQ-003",
+    "intent": "exchange_rate",
+    "risk_tier": "low",
+    "question_en": "How are foreign exchange rates determined and where can I check today's rate?",
+    "question_am": "የዕለቱን የውጭ ምንዛሬ ተመን የት ማየት እችላለሁ?",
+    "answer_en": "Indicative daily buying and selling exchange rates (USD, EUR, GBP, etc. against ETB) are published every business morning in the mobile app under 'FX Rates' and on our official website. Because rates fluctuate intraday per National Bank of Ethiopia (NBE) directives, always check the live rate screen before confirming a transaction.",
+    "answer_am": "የዕለቱ የውጭ ምንዛሬ መግዣና መሸጫ ተመኖች (ዶላር፣ ዩሮ፣ ፓውንድ ወደ ብር) በየቀኑ በሞባይል አፑ 'የምንዛሬ ተመን' ክፍል እና በይፋዊ ድህረ ገጻችን ላይ ይታተማሉ። የምንዛሬ ተመን በኢትዮጵያ ብሔራዊ ባንክ መመሪያ መሰረት በቀን ውስጥ ሊለዋወጥ ስለሚችል ግብይት ከማረጋገጥዎ በፊት የቀጥታ ተመኑን በአፑ ይመልከቱ።",
+    "policy_note": "Assistant must never fabricate live numeric exchange rates."
+  },
+  {
+    "faq_id": "FAQ-004",
+    "intent": "transfer_timing",
+    "risk_tier": "low",
+    "question_en": "How long do domestic and international bank transfers take?",
+    "question_am": "የሀገር ውስጥ እና ዓለም አቀፍ የባንክ ዝውውር ምን ያህል ጊዜ ይፈጃል?",
+    "answer_en": "Same-bank transfers are instant (24/7). Interbank transfers via EthSwitch/RTGS typically settle within minutes during business hours or the next business morning on weekends/holidays. International SWIFT transfers generally take 2 to 5 business days depending on intermediary banks.",
+    "answer_am": "በተመሳሳይ ባንክ ውስጥ የሚደረግ ዝውውር በ24/7 ወዲያውኑ ይደርሳል። ወደ ሌላ ባንክ በኢትስዊች የሚደረግ ዝውውር በስራ ሰዓት በደቂቃዎች ውስጥ፣ ቅዳሜና እሁድ ወይም በበዓላት ደግሞ በሚቀጥለው የስራ ቀን ይገባል። ዓለም አቀፍ የስዊፍት ዝውውር እንደ አማላጅ ባንኮች ሁኔታ ከ2 እስከ 5 የስራ ቀናት ይፈጃል።",
+    "policy_note": "Standard SLA guidance."
+  },
+  {
+    "faq_id": "FAQ-005",
+    "intent": "atm_support",
+    "risk_tier": "low",
+    "question_en": "Where can I use my card at ATMs and find nearby locations?",
+    "question_am": "ካርዴን በየትኞቹ ኤቲኤም ማሽኖች መጠቀም እና በአቅራቢያዬ ያሉትን የት ማየት እችላለሁ?",
+    "answer_en": "Your debit card works at all our bank ATMs and any EthSwitch-enabled ATM nationwide (interbank fee may apply on other banks' ATMs). International Visa/Mastercard-enabled cards also work abroad where supported. Use 'Locations -> ATMs' in the mobile app to find the nearest active ATM.",
+    "answer_am": "የዴቢት ካርድዎ በሁሉም የባንካችን ኤቲኤሞች እና በሀገር አቀፍ የኢትስዊች ኤቲኤሞች ላይ ይሰራል (በሌላ ባንክ ኤቲኤም አነስተኛ የአገልግሎት ክፍያ ሊኖር ይችላል)። በአቅራቢያዎ የሚገኙ ኤቲኤሞችን በሞባይል አፑ 'ቅርንጫፎችና ኤቲኤም' ክፍል ማየት ይችላሉ።",
+    "policy_note": "Self-service locator info."
+  },
+  {
+    "faq_id": "FAQ-006",
+    "intent": "verify_my_identity",
+    "risk_tier": "low",
+    "question_en": "How do I verify my identity (KYC) and what IDs are accepted?",
+    "question_am": "ማንነቴን (KYC) እንዴት አረጋግጣለሁ እና ምን መታወቂያዎች ይቀበላሉ?",
+    "answer_en": "Open the app, go to 'Profile -> Identity Verification (KYC)', and upload a clear photo of an accepted government ID—Fayda National Digital ID, valid Passport, Kebele ID, or Driving License—along with a live selfie. Review typically completes within 24 hours.",
+    "answer_am": "በሞባይል አፑ 'መገለጫ -> የማንነት ማረጋገጫ (KYC)' ውስጥ በመግባት የፋይዳ ዲጂታል መታወቂያ፣ የጸና ፓስፖርት፣ የቀበሌ መታወቂያ ወይም የመንጃ ፈቃድ ግልጽ ፎቶ እና የፊት ፎቶ (ሰልፊ) ይጫኑ። ማረጋገጫው በአብዛኛው በ24 ሰዓት ውስጥ ይጠናቀቃል።",
+    "policy_note": "Never ask user to paste ID numbers directly into unencrypted chat."
+  },
+  {
+    "faq_id": "FAQ-007",
+    "intent": "declined_card_payment",
+    "risk_tier": "medium",
+    "question_en": "Why was my card payment declined?",
+    "question_am": "የካርድ ክፍያዬ ለምን ውድቅ ተደረገ?",
+    "answer_en": "Common reasons for a declined card payment include: (1) card temporarily frozen in the app, (2) daily POS/online spending limit reached, (3) insufficient available balance after pending holds, (4) online/international payments disabled in Card Settings, or (5) incorrect PIN/CVV. Check 'Cards -> Controls' in the app; if all settings look normal, ask to speak with our Card Support team.",
+    "answer_am": "የካርድ ክፍያ ውድቅ የሚሆንባቸው ዋና ምክንያቶች፦ (1) ካርዱ በአፑ ውስጥ ጊዜያዊ መቆለፉ፣ (2) የቀን ወጪ ገደብ መሙላቱ፣ (3) በቂ ቀሪ ሂሳብ አለመኖሩ፣ (4) የኦንላይን ወይም የውጭ ክፍያ አማራጭ መዘጋቱ፣ ወይም (5) የተሳሳተ ፒን መግባቱ ናቸው። በአፑ 'ካርዶች -> ቅንብሮች' ያረጋግጡ፤ ችግሩ ከቀጠለ ከካርድ ድጋፍ ሰራተኛ ጋር እናገናኝዎታለን።",
+    "policy_note": "Escalate if user reports repeated unexplained declines."
+  },
+  {
+    "faq_id": "FAQ-008",
+    "intent": "failed_transfer",
+    "risk_tier": "medium",
+    "question_en": "Why did my bank transfer fail?",
+    "question_am": "የባንክ ዝውውሬ ለምን አልተሳካም?",
+    "answer_en": "Transfers can fail due to an incorrect recipient account number, exceeding your daily transfer limit, temporary interbank network downtime, or insufficient balance including transfer fees. Verify the recipient details and check your recent transaction history before retrying to avoid duplicate transfers.",
+    "answer_am": "ዝውውር የማይሳካው በተሳሳተ የተቀባይ ሂሳብ ቁጥር፣ የቀን ዝውውር ገደብ በማለፍ፣ በጊዜያዊ የኔትወርክ መቆራረጥ ወይም የዝውውር ክፍያን ጨምሮ በቂ ቀሪ ሂሳብ ባለመኖሩ ሊሆን ይችላል። ድርብ ዝውውር እንዳይፈጠር እንደገና ከመሞከርዎ በፊት የግብይት ታሪክዎን ያረጋግጡ።",
+    "policy_note": "If debited despite failure message, escalate to Payments Ops."
+  },
+  {
+    "faq_id": "FAQ-009",
+    "intent": "pin_blocked",
+    "risk_tier": "medium",
+    "question_en": "My card PIN is blocked after wrong attempts. How do I unblock it?",
+    "question_am": "የካርዴ ፒን በተሳሳተ ሙከራ ተቆልፏል፤ እንዴት አስከፍታለሁ?",
+    "answer_en": "After 3 consecutive incorrect PIN entries, your card PIN locks automatically for protection. You can request a PIN unblock/reset in the mobile app under 'Cards -> Unblock PIN' (requires biometric/OTP verification) or visit any branch with your valid government ID.",
+    "answer_am": "ፒንዎን 3 ጊዜ በተከታታይ በስህተት ካስገቡ ለደህንነት ሲባል ካርድዎ በራስ-ሰር ይቆለፋል። በሞባይል አፑ 'ካርዶች -> ፒን ክፈት' በመጠቀም ወይም የጸና መታወቂያዎን ይዘው ወደ ማንኛውም ቅርንጫፍ በመሄድ ማስከፈት ይችላሉ።",
+    "policy_note": "Never unlock PIN over unauthenticated chat."
+  },
+  {
+    "faq_id": "FAQ-010",
+    "intent": "card_not_working",
+    "risk_tier": "medium",
+    "question_en": "What should I do if my bank card is not working or unreadable?",
+    "question_am": "የባንክ ካርዴ አይሰራም ወይም በማሽን አይነበብም፤ ምን ላድርግ?",
+    "answer_en": "First check in the mobile app that your card is activated, not expired, and not frozen. Gently wipe the gold EMV chip and test on another terminal. If machines still display 'Unreadable Card', the chip may be damaged—order a replacement card in the app under 'Cards -> Replace Damaged Card' or contact Card Support.",
+    "answer_am": "በመጀመሪያ ካርድዎ በአፑ ውስጥ የነቃ፣ ጊዜው ያላለፈበት እና ያልታገደ መሆኑን ያረጋግጡ። የካርዱን ቺፕ በቀስታ አጽድተው በሌላ ማሽን ይሞክሩ። አሁንም 'የማይነበብ ካርድ' ካለ ቺፑ ተበላሽቶ ሊሆን ስለሚችል በአፑ 'ካርዶች -> የተበላሸ ካርድ ቀይር' በመምረጥ ወይም የደንበኛ አገልግሎትን በማነጋገር አዲስ ካርድ ያዝዙ።",
+    "policy_note": "Guided troubleshooting."
+  },
+  {
+    "faq_id": "FAQ-011",
+    "intent": "request_refund",
+    "risk_tier": "medium",
+    "question_en": "How do I request a refund or dispute a merchant order?",
+    "question_am": "ለተሰረዘ ወይም ላልደረሰ ግዢ ተመላሽ ገንዘብ (ሪፈንድ) እንዴት እጠይቃለሁ?",
+    "answer_en": "First contact the merchant and keep written proof of cancellation or return (receipts/emails). Most merchant refunds post within 5–10 business days. If the merchant refuses or fails to refund after 15 days, open the transaction in the app and tap 'Report an Issue -> Request Chargeback' to open a formal dispute.",
+    "answer_am": "በመጀመሪያ ነጋዴውን ያነጋግሩ እና የመሰረዣ ወይም የመመለሻ ማስረጃ (ደረሰኝ/ኢሜይል) ያስቀምጡ። አብዛኛዎቹ ተመላሾች ከ5 እስከ 10 የስራ ቀናት ውስጥ ይገባሉ። ነጋዴው ከ15 ቀን በኋላ ካልመለሰልዎት በአፑ ውስጥ ግብይቱን ከፍተው 'ችግር ሪፖርት አድርግ -> ተመላሽ ጠይቅ' የሚለውን በመጫን የይገባኛል ጥያቄ ማስገባት ይችላሉ።",
+    "policy_note": "Dispute SLA guidance."
+  },
+  {
+    "faq_id": "FAQ-012",
+    "intent": "balance_not_updated_after_bank_transfer",
+    "risk_tier": "medium",
+    "question_en": "Why has my balance not updated after an incoming bank transfer?",
+    "question_am": "ወደ ሂሳቤ ገንዘብ ከተላለፈ በኋላ ቀሪ ሂሳቤ ለምን አልታደሰም?",
+    "answer_en": "Pull down to refresh your home screen and log out/in to clear app cache. Note that interbank transfers sent after cutoff hours or on weekends settle on the next business day. If the sender's receipt shows 'Completed' for over 24 business hours and your balance still has not updated, escalate to our Payments team with the transfer reference number.",
+    "answer_am": "የአፑን ዋና ገጽ ወደ ታች በመሳብ ያድሱ ወይም ወጥተው እንደገና ይግቡ። ከስራ ሰዓት ውጭ ወይም ቅዳሜና እሁድ የተላኩ የሌላ ባንክ ዝውውሮች በሚቀጥለው የስራ ቀን ይገባሉ። የላኪው ደረሰኝ 'ተጠናቋል' ካለ ከ24 የስራ ሰዓታት በላይ ሆኖት ቀሪ ሂሳብዎ ካልታደሰ የዝውውር መለያ ቁጥሩን ይዘው ከክፍያ ድጋፍ ሰራተኛ ጋር ይገናኙ።",
+    "policy_note": "Check settlement window before escalating."
+  },
+  {
+    "faq_id": "FAQ-013",
+    "intent": "passcode_forgotten",
+    "risk_tier": "medium",
+    "question_en": "How do I reset a forgotten mobile banking passcode?",
+    "question_am": "የረሳሁትን የሞባይል ባንኪንግ የይለፍ ቃል እንዴት መልሼ አስተካክላለሁ?",
+    "answer_en": "On the login screen, tap 'Forgot Passcode', verify your registered phone number via SMS OTP, and complete ID/biometric verification to set a new passcode. Never share the SMS OTP with anyone—bank staff will never ask for your OTP.",
+    "answer_am": "በመግቢያው ገጽ ላይ 'የይለፍ ቃል ረሳሁ' የሚለውን ይጫኑ፤ የተመዘገበውን ስልክ ቁጥርዎን በኤስኤምኤስ ኦቲፒ ካረጋገጡ በኋላ አዲስ የይለፍ ቃል ማዘጋጀት ይችላሉ። የኤስኤምኤስ ኦቲፒ ኮድዎን ለማንም አያጋሩ—የባንክ ሰራተኞች በፍጹም ኦቲፒ አይጠይቁም።",
+    "policy_note": "Anti-phishing OTP reminder required."
+  },
+  {
+    "faq_id": "FAQ-014",
+    "intent": "lost_or_stolen_card",
+    "risk_tier": "critical",
+    "question_en": "What should I do if my card is lost or stolen?",
+    "question_am": "ካርዴ ከጠፋ ወይም ከተሰረቀ ምን ላድርግ?",
+    "answer_en": "URGENT: Immediately freeze your card in the app under 'Cards -> Freeze Card'. Because a lost or stolen card carries immediate fraud risk, I am escalating you right now to our 24/7 Fraud & Card Security Desk to permanently block the card and issue a replacement.",
+    "answer_am": "አስቸኳይ፦ እባክዎ ወዲያውኑ በአፑ 'ካርዶች -> ካርድ አግድ' በመጫን ካርድዎን ይቆልፉ። የጠፋ ወይም የተሰረቀ ካርድ አፋጣኝ የማጭበርበር ስጋት ስላለው ካርዱን በቋሚነት ለማገድና አዲስ ለማዘዝ አሁኑኑ ወደ 24/7 የደህንነት እና ፍሮድ ቡድናችን እያስተላለፍኩዎት ነው።",
+    "policy_note": "MANDATORY CRITICAL ESCALATION."
+  },
+  {
+    "faq_id": "FAQ-015",
+    "intent": "compromised_card",
+    "risk_tier": "critical",
+    "question_en": "My card details were exposed or phished. What do I do?",
+    "question_am": "የካርዴ ሚስጥር መረጃ ተጠልፏል ወይም ለአጭበርባሪ ተጋልጧል፤ ምን ላድርግ?",
+    "answer_en": "URGENT: Freeze your card immediately in the mobile app and do not share any OTP codes. Because your card details may be compromised, I am escalating your case immediately to our Fraud & Security Specialist to cancel the card and monitor your account.",
+    "answer_am": "አስቸኳይ፦ እባክዎ ካርድዎን ወዲያውኑ በሞባይል አፑ ይቆልፉ እና ምንም አይነት ኦቲፒ ኮድ ለማንም አይስጡ። የካርድዎ መረጃ አደጋ ላይ ስለወደቀ ካርዱን ለመሰረዝ እና ሂሳብዎን ለመጠበቅ ወዲያውኑ ወደ የፍሮድ እና ደህንነት ባለሙያ እያስተላለፍኩዎት ነው።",
+    "policy_note": "MANDATORY CRITICAL ESCALATION."
+  },
+  {
+    "faq_id": "FAQ-016",
+    "intent": "card_payment_not_recognised",
+    "risk_tier": "critical",
+    "question_en": "I see a card payment I do not recognize.",
+    "question_am": "በካርዴ ላይ የማላውቀው ክፍያ ተቀንሶብኛል።",
+    "answer_en": "URGENT: Please freeze your card in the app right away to stop further unauthorized charges. I am escalating you immediately to our Fraud & Disputes Desk to secure your card and initiate an unauthorized-transaction investigation.",
+    "answer_am": "አስቸኳይ፦ ተጨማሪ ያልተፈቀደ ክፍያ እንዳይፈጸም እባክዎ ካርድዎን በአፑ ወዲያውኑ ይቆልፉ። ካርድዎን ለመጠበቅ እና ያልታወቀውን ግብይት ለማጣራት አሁኑኑ ወደ የፍሮድ እና ክርክር ቡድናችን እያስተላለፍኩዎት ነው።",
+    "policy_note": "MANDATORY CRITICAL ESCALATION."
+  },
+  {
+    "faq_id": "FAQ-017",
+    "intent": "cash_withdrawal_not_recognised",
+    "risk_tier": "critical",
+    "question_en": "There is an ATM cash withdrawal I did not make.",
+    "question_am": "እኔ ሳላወጣ ከኤቲኤም ገንዘብ ወጥቶብኛል።",
+    "answer_en": "URGENT: Unauthorized ATM withdrawals require immediate security action. Freeze your card in the app now. I am connecting you directly to our 24/7 Fraud & Security Desk to lock your card and open an urgent fraud investigation.",
+    "answer_am": "አስቸኳይ፦ ያለ ፈቃድዎ የተደረገ የኤቲኤም ገንዘብ ማውጣት አፋጣኝ እርምጃ ይፈልጋል። ካርድዎን አሁኑኑ በአፑ ይቆልፉ። ካርድዎን ለማገድ እና አስቸኳይ ምርመራ ለመጀመር ቀጥታ ወደ 24/7 የፍሮድ እና ደህንነት ክፍላችን እያገናኘሁዎት ነው።",
+    "policy_note": "MANDATORY CRITICAL ESCALATION."
+  },
+  {
+    "faq_id": "FAQ-018",
+    "intent": "direct_debit_payment_not_recognised",
+    "risk_tier": "critical",
+    "question_en": "An unauthorized direct debit was charged to my account.",
+    "question_am": "ያልፈቀድኩት ቀጥታ ቅናሽ (ዳይሬክት ዴቢት) ከሂሳቤ ተቆርጧል።",
+    "answer_en": "URGENT: Unrecognized direct debits must be stopped and disputed immediately. I am escalating you to our Fraud & Security Desk to revoke the unauthorized mandate and investigate the deduction.",
+    "answer_am": "አስቸኳይ፦ ያልተፈቀደ ቀጥታ ቅናሽ ወዲያውኑ መቆም እና መጣራት አለበት። ያልተፈቀደውን ፍቃድ ለመሰረዝ እና ገንዘብዎን ለማጣራት አሁኑኑ ወደ የፍሮድ እና ደህንነት ቡድናችን እያስተላለፍኩዎት ነው።",
+    "policy_note": "MANDATORY CRITICAL ESCALATION."
+  },
+  {
+    "faq_id": "FAQ-019",
+    "intent": "lost_or_stolen_phone",
+    "risk_tier": "critical",
+    "question_en": "My phone with the banking app was lost or stolen.",
+    "question_am": "የባንክ አፕ ያለበት ስልኬ ጠፍቷል ወይም ተሰርቋል።",
+    "answer_en": "URGENT: Contact your telecom provider (Ethio Telecom / Safaricom) to suspend your SIM card immediately. I am escalating you right now to our Security Desk to lock your mobile banking profile and revoke active app sessions.",
+    "answer_am": "አስቸኳይ፦ ሲም ካርድዎን ወዲያውኑ ለማስዘጋት የቴሌኮም አቅራቢዎን (ኢትዮ ቴሌኮም / ሳፋሪኮም) ያነጋግሩ። የሞባይል ባንኪንግ ሂሳብዎን ለመቆለፍ እና ንቁ መግቢያዎችን ለማቋረጥ አሁኑኑ ወደ የደህንነት ቡድናችን እያስተላለፍኩዎት ነው።",
+    "policy_note": "MANDATORY CRITICAL ESCALATION."
+  },
+  {
+    "faq_id": "FAQ-020",
+    "intent": "transfer_not_received_by_recipient",
+    "risk_tier": "high",
+    "question_en": "The transfer I sent has not reached the recipient.",
+    "question_am": "የላኩት ገንዘብ ለተቀባዩ አልደረሰም።",
+    "answer_en": "Because your funds were debited but not received, a Payments Operations specialist needs to trace the settlement reference. I am escalating your request to Payments Operations—please keep your transaction date, amount, and reference ID ready (do not share your PIN).",
+    "answer_am": "ገንዘቡ ከሂሳብዎ ተቀንሶ ለተቀባዩ ስላልደረሰ የክፍያ ኦፕሬሽን ባለሙያ የዝውውሩን መለያ መፈተሽ አለበት። ጥያቄዎን ወደ ክፍያ ኦፕሬሽን እያስተላለፍኩ ነው—እባክዎ የዝውውር ቀን፣ መጠን እና የማጣቀሻ ቁጥሩን ያዘጋጁ።",
+    "policy_note": "MANDATORY HIGH-RISK ESCALATION."
+  },
+  {
+    "faq_id": "FAQ-021",
+    "intent": "wrong_amount_of_cash_received",
+    "risk_tier": "high",
+    "question_en": "The ATM dispensed no cash or less cash than debited.",
+    "question_am": "ኤቲኤሙ ገንዘብ ሳይሰጠኝ ወይም ጎድሎ ሂሳቤ ተቀንሷል።",
+    "answer_en": "ATM cash-dispense discrepancies require terminal reconciliation by our Disputes team. I am escalating your case to Disputes—please have the ATM location, approximate time, and requested vs. received amount ready. Reversals are typically processed after ATM reconciliation.",
+    "answer_am": "የኤቲኤም ጥሬ ገንዘብ ልዩነት በክርክርና ማጣራት ቡድናችን የማሽን ሂሳብ ማስታረቅ ይፈልጋል። ጉዳይዎን ወደ ክርክር ቡድን እያስተላለፍኩ ነው—እባክዎ የኤቲኤሙን ቦታ፣ ሰዓት እና የጠየቁትንና ያገኙትን መጠን ያዘጋጁ።",
+    "policy_note": "MANDATORY HIGH-RISK ESCALATION."
+  },
+  {
+    "faq_id": "FAQ-022",
+    "intent": "transaction_charged_twice",
+    "risk_tier": "high",
+    "question_en": "I was charged twice for a single transaction.",
+    "question_am": "ለአንድ ግዢ ሁለት ጊዜ ተቆርጦብኛል።",
+    "answer_en": "Note that one entry may be a temporary pending authorization that auto-reverses within 3–5 business days. However, to ensure no duplicate settlement occurs, I am escalating your case to our Disputes Specialist to inspect both postings and initiate a refund if both settled.",
+    "answer_am": "አንዱ ምዝገባ ከ3–5 የስራ ቀናት ውስጥ በራስ-ሰር የሚመለስ ጊዜያዊ ማቆያ ሊሆን ቢችልም፣ ድርብ ክፍያ እንዳይቀርብዎት ሁለቱንም ግብይቶች ለመፈተሽ እና ተመላሽ ለማስጀመር ጉዳይዎን ወደ የክርክር ባለሙያ እያስተላለፍኩ ነው።",
+    "policy_note": "MANDATORY HIGH-RISK ESCALATION."
+  },
+  {
+    "faq_id": "FAQ-023",
+    "intent": "card_swallowed",
+    "risk_tier": "high",
+    "question_en": "An ATM swallowed my card.",
+    "question_am": "ኤቲኤሙ ካርዴን ዋጠብኝ።",
+    "answer_en": "For your safety, please freeze the card in the mobile app immediately. I am escalating you to our Card Support Specialist to permanently block the retained card and guide you on branch retrieval or replacement.",
+    "answer_am": "ለደህንነትዎ ሲባል ካርድዎን ወዲያውኑ በሞባይል አፑ ይቆልፉ። በኤቲኤም ውስጥ የቀረውን ካርድ በአስተማማኝ ሁኔታ ለማገድ እና ከቅርንጫፍ መመለሻ ወይም ምትክ ካርድ ሂደት ለመምራት ወደ ካርድ ድጋፍ ባለሙያ እያስተላለፍኩዎት ነው።",
+    "policy_note": "MANDATORY HIGH-RISK ESCALATION."
+  },
+  {
+    "faq_id": "FAQ-024",
+    "intent": "terminate_account",
+    "risk_tier": "high",
+    "question_en": "How do I close my bank account permanently?",
+    "question_am": "የባንክ ሂሳቤን በቋሚነት እንዴት እዘጋለሁ?",
+    "answer_en": "Account closure requires formal identity verification, clearing any pending transactions or loan balances, and transferring out remaining funds. I am escalating you to an Account Specialist who can guide you through the official closure checklist.",
+    "answer_am": "የባንክ ሂሳብ መዝጋት ይፋዊ የማንነት ማረጋገጫ፣ በመጠባበቅ ላይ ያሉ ግብይቶችን ወይም ብድሮችን ማጠናቀቅ እና ቀሪ ገንዘብ ማውጣትን ይጠይቃል። የመዝጊያ ሂደቱን እንዲያጠናቅቁ ወደ የሂሳብ ባለሙያ እያስተላለፍኩዎት ነው።",
+    "policy_note": "MANDATORY HIGH-RISK ESCALATION."
+  },
+  {
+    "faq_id": "FAQ-025",
+    "intent": "unable_to_verify_identity",
+    "risk_tier": "high",
+    "question_en": "My identity verification keeps failing in the app.",
+    "question_am": "በአፑ ውስጥ የማንነት ማረጋገጫዬ በተደጋጋሚ አልተሳካም።",
+    "answer_en": "Repeated KYC verification failures require manual document review to ensure your account is not unfairly restricted. I am escalating you to our KYC Support Specialist—please have your original ID ready for manual verification.",
+    "answer_am": "በተደጋጋሚ የሚከሽፍ የማንነት ማረጋገጫ ሂሳብዎ ሳይገደብ እንዲፈታ በባለሙያ በእጅ መረጋገጥ አለበት። ጉዳይዎን ወደ የKYC ድጋፍ ባለሙያ እያስተላለፍኩ ነው—እባክዎ ዋና መታወቂያዎን ያዘጋጁ።",
+    "policy_note": "MANDATORY HIGH-RISK ESCALATION."
+  },
+  {
+    "faq_id": "FAQ-026",
+    "intent": "card_arrival",
+    "risk_tier": "low",
+    "question_en": "When will my newly ordered card arrive?",
+    "question_am": "ያዘዝኩት አዲስ ካርድ መቼ ይደርሰኛል?",
+    "answer_en": "Physical cards ordered for branch pickup or delivery in Addis Ababa typically take 3–5 business days, and 5–10 business days for regional branches. Track status under 'Cards -> Track Delivery' in the mobile app.",
+    "answer_am": "በአዲስ አበባ የታዘዙ ካርዶች ከ3–5 የስራ ቀናት፣ በክልል ቅርንጫፎች ደግሞ ከ5–10 የስራ ቀናት ውስጥ ይደርሳሉ። ሁኔታውን በአፑ 'ካርዶች -> የካርድ ሁኔታ' ውስጥ መከታተል ይችላሉ።",
+    "policy_note": "General Banking77 coverage."
+  },
+  {
+    "faq_id": "FAQ-027",
+    "intent": "top_up_limits",
+    "risk_tier": "low",
+    "question_en": "What are my account top-up and daily transaction limits?",
+    "question_am": "የሂሳብ መሙላት እና የቀን ግብይት ገደቤ ስንት ነው?",
+    "answer_en": "Transaction and top-up limits depend on your KYC verification tier (Basic vs. Full KYC) in accordance with NBE regulations. Check your exact personal limits in the app under 'Profile -> Account Limits'.",
+    "answer_am": "የግብይት እና የሂሳብ መሙላት ገደቦች በኢትዮጵያ ብሔራዊ ባንክ መመሪያ መሰረት እንደ የKYC ማረጋገጫ ደረጃዎ ይለያያሉ። የግል ገደብዎን በአፑ 'መገለጫ -> የሂሳብ ገደቦች' ውስጥ ይመልከቱ።",
+    "policy_note": "Do not quote personalized account limits."
+  },
+  {
+    "faq_id": "FAQ-028",
+    "intent": "transfer_fee_charged",
+    "risk_tier": "low",
+    "question_en": "What fees apply to bank transfers?",
+    "question_am": "ለባንክ ዝውውር ምን ያህል የአገልግሎት ክፍያ ይቆረጣል?",
+    "answer_en": "Same-bank mobile transfers are free or carry a minimal tariff per our published fee schedule; interbank transfers via EthSwitch and international SWIFT wires incur standard network fees shown transparently on the confirmation screen before you authorize any transfer.",
+    "answer_am": "በተመሳሳይ ባንክ የሚደረግ የሞባይል ዝውውር ነጻ ወይም በታተመው የታሪፍ ሰንጠረዥ መሰረት አነስተኛ ክፍያ አለው። የሌላ ባንክ እና የስዊፍት ዝውውር ክፍያዎች ዝውውሩን ከማረጋገጥዎ በፊት በግልጽ በስክሪኑ ላይ ይታያሉ።",
+    "policy_note": "General tariff guidance."
+  },
+  {
+    "faq_id": "FAQ-029",
+    "intent": "pending_transfer",
+    "risk_tier": "low",
+    "question_en": "Why is my transfer showing as pending?",
+    "question_am": "ዝውውሬ ለምን በመጠባበቅ ላይ (Pending) ይላል?",
+    "answer_en": "A 'Pending' status means the transfer has been initiated and is awaiting interbank clearing or routine security screening. Domestic interbank transfers usually clear by the next business session; if it stays pending for over 24 business hours, please contact Payments Operations.",
+    "answer_am": "'በመጠባበቅ ላይ' ማለት ዝውውሩ ተጀምሮ የባንኮች ማጣሪያ ወይም መደበኛ የደህንነት ፍተሻ እየጠበቀ ነው። የሀገር ውስጥ ዝውውር በሚቀጥለው የስራ ክፍለ ጊዜ ይጠናቀቃል፤ ከ24 የስራ ሰዓት በላይ ከቆየ የክፍያ ድጋፍን ያነጋግሩ።",
+    "policy_note": "Standard status guidance."
+  },
+  {
+    "faq_id": "FAQ-030",
+    "intent": "receiving_money",
+    "risk_tier": "low",
+    "question_en": "How can I receive domestic or international money into my account?",
+    "question_am": "ከሀገር ውስጥ ወይም ከውጭ ሀገር ወደ ሂሳቤ ገንዘብ እንዴት መቀበል እችላለሁ?",
+    "answer_en": "Share only your Account Name, Account Number, and for international transfers our Bank SWIFT/BIC code (available under 'Account Details' in the app). Never share your PIN, password, or OTP to receive money.",
+    "answer_am": "ገንዘብ ለመቀበል የሂሳብ ስምዎን፣ የሂሳብ ቁጥርዎን እና ለውጭ ሀገር ዝውውር የባንካችንን SWIFT ኮድ (በአፑ 'የሂሳብ ዝርዝር' ውስጥ የሚገኝ) ብቻ ያጋሩ። ገንዘብ ለመቀበል በፍጹም ፒን፣ ፓስወርድ ወይም ኦቲፒ አያስፈልግም።",
+    "policy_note": "Anti-scam reminder."
+  }
+]
