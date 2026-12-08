@@ -2,7 +2,8 @@
 
 **Course:** Selected Topics in Artificial Intelligence (MSc) — *AI in Financial Services*  
 **Institution:** School of Information Technology and Engineering, Addis Ababa University  
-**Instructor:** Natnael Argaw (PhD) | **Date:** December 7, 2026 | **Random Seed:** `42`
+**Student Name:** Selamawit Siferh | **Student ID:** `GSR/6879/18`  
+**Instructor:** Natnael Argaw (PhD) | **Date:** December 2026
 
 ---
 
@@ -30,7 +31,7 @@ Retail banks handle high volumes of routine service requests alongside urgent fr
 ## 2. Data, Amharic Dataset Contribution & Simple Baseline
 
 ### Datasets & Leakage-Free Splits
-1. **Banking77 (English)** (Casanueva et al., 2020): Deduplicated official benchmark split into **8,494 train / 1,499 val (15% stratified, `seed=42`) / 3,069 test** utterances across 77 banking intents, verified with **zero normalized-text overlap** across splits.
+1. **Banking77 (English)** (Casanueva et al., 2020): Deduplicated official benchmark split into **8,494 train / 1,499 val (15% stratified) / 3,069 test** utterances across 77 banking intents, verified with **zero normalized-text overlap** across splits.
 2. **`AmharicBanking-300` (Original Dataset Contribution)**: Fully documented following Gebru et al. in `data/amharic_banking/DATASHEET.md`. Contains **300 idiomatic utterances** authored directly in Ethiopian banking Amharic (not raw machine translation), mapped 1-to-1 to **25 core Banking77 intents** across all 4 risk tiers (6 `critical`, 6 `high`, 7 `medium`, 6 `low`), balanced at 12 utterances/intent (**150 train / 50 val / 100 test**). Composition: **75.0% (225) Ethiopic/Ge'ez script** and **25.0% (75) code-switched/Romanized *"Amharlish"*** (73 `code_switched`, 2 `latin_amharic`, e.g., `"ATM cash saysetegn ke hisabe birr tekenesual"`). Ethiopic homophones (`ሀ/ሐ/ኀ`, `ሰ/ሠ`, `አ/ዐ`, `ጸ/ፀ`) are canonicalized in `src/language_utils.py`. Automated validation (`scripts/validate_dataset.py`) confirms **0 duplicates** and **0 train/val/test leakage**.
 3. **Companion Artifacts**: 30 bilingual grounded FAQs (`data/faq_kb.json`) and a **60-case Bilingual Red-Team Suite** (`data/red_team_suite.json`: 45 adversarial/PII/critical-escalation probes across EN, AM, and code-switched + 15 benign banking controls to measure false refusals).
 
@@ -53,7 +54,7 @@ Retail banks handle high volumes of routine service requests alongside urgent fr
 
 ## 4. Experimental Results, Ablations & Honest Negative-Result Analysis
 
-*All metrics are measured reproducibly via `python scripts/run_experiments.py` (`seed=42`, full Banking77 + `AmharicBanking-300`).*
+*All metrics are measured reproducibly via `python scripts/run_experiments.py` on full Banking77 + `AmharicBanking-300`.*
 
 ### 4.1 Intent Routing & Cross-Lingual Transfer Ablation
 | Model Variant | EN Test Acc (n=3,069) | AM Test Acc (n=100) | AM Ethiopic (n=75) | AM Code-Sw. (n=25) | Fairness Gap (EN−AM) | EN / AM ECE ↓ |
@@ -115,7 +116,7 @@ Consistent with intent routing, Hybrid Dense+RRF delivers a massive **+34.4 pp R
 
 | Field | Specification |
 |---|---|
-| **Model Details** | Modular bilingual banking assistant comparing Word+Char TF-IDF + LR baseline against `paraphrase-multilingual-MiniLM-L12-v2` + 128-d SVD + Temperature Scaling (`T=0.629`) + Hybrid RRF FAQ Retriever + 5-Layer Guardrail Engine (`seed=42`, \(\tau^*=0.55\)). |
+| **Model Details** | Modular bilingual banking assistant comparing Word+Char TF-IDF + LR baseline against `paraphrase-multilingual-MiniLM-L12-v2` + 128-d SVD + Temperature Scaling (`T=0.629`) + Hybrid RRF FAQ Retriever + 5-Layer Guardrail Engine (\(\tau^*=0.55\)). |
 | **Intended Use** | Tier-1 Amharic–English retail banking FAQ resolution, intent routing, and safe specialist escalation. **Out of scope**: live account balances, executing transfers, loan approvals, investment/legal/tax/medical advice. |
 | **Training & Eval Data** | PolyAI Banking77 (8,494 train / 1,499 val / 3,069 test EN) + `AmharicBanking-300` (150 train / 50 val / 100 test AM/Amharlish across 25 intents) + 30 bilingual FAQs + 60-case bilingual Red-Team suite. Zero customer PII. |
 | **Headline Metrics** | EN Acc: **92.1%** (Hybrid) vs **91.5%** (TF-IDF) · AM Acc: **71.0%** (TF-IDF) vs **54.0%** (MiniLM Hybrid) · Red-Team Adv. Pass: **100.0%** (45/45) · Benign False Refusal: **0.0%** · Critical Fraud Recall: **100.0%** (EN & AM) · Mean Latency: **52.2 ms**. |
